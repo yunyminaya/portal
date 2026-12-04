@@ -29,6 +29,9 @@ env:
     libdrm-dev
     libva-dev
 
+permissions:
+  contents: read
+
 jobs:
   # livekit-portal-core has no LiveKit, WebRTC or system deps, so it builds and tests
   # in seconds and must keep building for the browser.
